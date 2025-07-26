@@ -1,0 +1,13 @@
+{
+  "name": "ai-code-reviewer",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd Frontend && npm install && npm run build",
+    "install-backend": "cd Backend && npm install",
+    "install-frontend": "cd Frontend && npm install",
+    "dev": "concurrently \"cd Backend && npm start\" \"cd Frontend && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
